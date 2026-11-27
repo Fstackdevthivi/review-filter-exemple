@@ -1,0 +1,476 @@
+body{
+  font-family: 'Open Sans',Arial,sans-serif;
+}
+.styles-body{
+  max-width: 1200px;
+    display: flex;
+    gap: 48px;
+    margin: 75px auto;}
+.styles-main{
+  /*border: 1px solid #e5e5dd;*/
+  max-width:825px;
+}
+.styles_aside__W8bqt {
+    max-width: 350px;
+}
+.styles_aside__W8bqt .styles_asideItem__L0Qpz {
+    padding: 22px;
+}
+.paper_outline__lwsUX {
+    border: 1px solid #e5e5dd;
+}
+fieldset{
+  border: none;
+  /*background-color:red;*/
+  padding:0;
+  color:#3525a1;
+}
+.styles_fieldset__uRF8r+.styles_fieldset__uRF8r {
+    margin-top: 24px;
+}
+/*note*/
+.titre-colone{
+  /*position:absolute;*/
+  margin-bottom: 10px;
+}
+.button-toggle{
+  /*background-color:red; */
+  border-radius:12.5px;
+  height:40px;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  color:#3525a1;
+}
+.button-toggle-choise1, .button-toggle-choise2, .button-toggle-choise3, .button-toggle-choise4{
+  box-sizing:border-box;
+  /*background-color:blue;*/
+  height:100%;
+  width:25%;
+  padding:10px;
+  border:solid 1px #111;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.button-toggle-choise1{
+  border-radius:8px 0 0 8px;
+}
+.button-toggle-choise4{
+  border-radius:0 8px 8px 0;
+}
+/**/input[type="radio"]{
+  display:none;
+}
+input[type="radio"]:checked+span{
+  color:rgb(114,103,189);
+}
+.fa-star{font-size:14px;}
+
+/*note*/
+/*Emplacement*/
+.styles-select1, .styles-wrapper{
+    --elevation-surface: #fff;
+    --m-body-l-font-size: 16px;
+    --form-default: #1c1c1c;
+    --form-subtle: #696a6a;
+    --border-radius-m: 8px;
+    font: inherit;
+    font-size: var(--m-body-l-font-size);
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    border-radius: var(--border-radius-m);
+    color: var(--form-default);
+    border: 1px solid var(--form-subtle);
+    background: var(--elevation-surface);
+    height: 40px;
+    appearance: none;
+    line-height: normal;
+    padding-right: 40px; 
+}
+
+.styles-select1{
+  padding: 10px 16px;
+  display: block; 
+  appearance: none;
+  /*margin-bottom:10px; 
+  margin-top:16px;*/
+  margin-bottom:10px;
+} 
+.styles-wrapper{
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+.icon_appearance-default___4uy_{
+  text-rendering: optimizeSpeed;
+    font-size: 16px;
+    --form-subtle: #696a6a;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    vertical-align: middle;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 1220px;
+    top: 71px;
+    transform: translateY(-330%);
+    color: var(--form-subtle);
+    fill: currentColor;
+    width: 0.5em;
+    height: 0.5em;
+    pointer-events: none;
+}
+/*.icon_appearance-default___4uy_1{
+    text-rendering: optimizeSpeed;
+    font-size: 16px;
+    --form-subtle: #696a6a;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    vertical-align: middle;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    left: 310px;
+    top: 71px;
+    transform: translateY(1300%);
+    color: var(--form-subtle);
+    fill: currentColor;
+    width: .5em;
+    height: .5em;
+    pointer-events: none;
+}*/
+
+.text-input{
+    --border-radius-m: 8px;
+    --m-body-l-font-size: 16px;
+    --elevation-surface: #fff;
+    --form-default: #1c1c1c;
+    --form-subtle: #696a6a;
+    font: inherit;
+    font-size: var(--m-body-l-font-size);
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    border-radius: 0 var(--border-radius-m) var(--border-radius-m) 0;
+    color: var(--form-default);
+    border: 0px solid var(--form-subtle);
+    display: block;
+    background: var(--elevation-surface);
+    padding: 10px 16px;
+    height: 100%;
+    appearance: none;
+    line-height: normal;
+    /*padding-right: 40px;*/
+    transform: translatex(16px);
+  /*z-index:1;*/
+}
+
+.styles_inputWrapper__8RN0V{
+    text-rendering: optimizeSpeed;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-size: 16px;
+    --text-default: #1c1c1c;
+    color: var(--text-default);
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    letter-spacing: .5px;
+    font-weight: 400;
+    position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width:100%;
+}
+/*Emplacement*/
+/*Statut de l’entreprise*/
+.styles_fields__shgje {
+    display: flex;
+  flex-direction: column;
+}
+.styles_fields__shgje .styles_item__BrBDU {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0;
+    border-top: 1px solid #f2f2f5;
+}
+/*Statut de l’entreprise*/
+/*boutton*/
+.case-boutton{
+  margin-top: 24px;
+  /*padding: 10px 0;*/
+  display: flex;
+  justify-content:center;
+  height:42px;
+}
+/*button{width:200px;height:100%;}*/
+.V-button{
+  border-width: 0;
+  /*border-radius: 100px;*/
+    font-size: 15px;
+    line-height: 15px;
+    padding: 10px 15px;
+    color: #fff;
+  background-color: #3525a1;
+  width:100%;
+  border-radius:8px;
+}
+/*boutton*/
+/*triage*/
+.styles-select2, .styles-wrapper{
+    --elevation-surface: #fff;
+    --m-body-l-font-size: 16px;
+    --form-default: #1c1c1c;
+    --form-subtle: #696a6a;
+    --border-radius-m: 8px;
+    font: inherit;
+    font-size: var(--m-body-l-font-size);
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    border-radius: var(--border-radius-m);
+    color: var(--form-default);
+    border: 1px solid var(--form-subtle);
+    background: var(--elevation-surface);
+    height: 40px;
+    appearance: none;
+    line-height: normal;
+    /*padding-right: 40px;*/ 
+}
+
+.styles-select2{
+  padding: 10px 16px;
+  display: block; 
+  appearance: none;
+  /*margin-bottom:10px; 
+  margin-top:16px;*/
+} 
+
+.styles_feedHeading__ju0kk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  padding:12px;
+}
+.styles_desktop__AK27 {
+    display: flex;
+  align-items: center;
+}
+.styles_container__xxHTe .styles_label__ZfXG1 {
+    margin-right: 8px;
+}
+/*.icon_appearance-default___4uy_{
+    text-rendering: optimizeSpeed;
+    font-size: 16px;
+    --form-subtle: #696a6a;
+    font-family: TrustpilotDefaultFont,Arial,sans-serif;
+    font-weight: 400;
+    letter-spacing: .5px;
+    vertical-align: middle;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    right: 40px;
+    top: 71px;
+    transform: translateY(-50%);
+    color: var(--form-subtle);
+    fill: currentColor;
+    width: .5em;
+    height: .5em;
+    pointer-events: none;
+}*/
+/*triage*/
+/*def*/
+.section-theme-provider_theme-default__zZfHS{margin-bottom: 12px;}
+.banner-alert_wrapper__seZv_.banner-alert_info__eFa7V {
+    background-color: #3525a1;
+    color: #fff;
+}
+.banner-alert_wrapper__seZv_ {
+    position: relative;
+    display: flex;
+    padding: 16px;
+}
+
+.banner-alert_expandable-title__RpT5M{margin:0;}
+/*def*/
+/*comment*/
+.commentaire{
+    text-align: left;
+  margin-bottom: 12px;
+    position: relative;
+    /*padding: 30px;*/
+    line-height: 1.5;color: #666;
+  border: 1px solid #666;
+  position: relative;
+    background-size: cover;
+    background-position: 50%;
+    background-repeat: no-repeat;
+    width: 100%;
+
+}
+.et_pb_column_1_2{width: 850px;}
+.comment-content_{display:flex;}
+.comment-content{
+    display: block;
+    position: relative;
+}
+/*.comment-content_ {padding: 30px 30px 32px 30px;}*/
+.comment-customer{padding:15px;}
+.comment-customer p{margin:0;}
+.detail-entrps {
+    padding: 5px 32px 5px 32px;
+    font-weight: 700;
+    display: block;
+  border-top: 1px solid #666;
+  background-color: #3525a1;
+    color: #fff;
+}
+.avatar{
+  width:83.5px;
+  height:83.5px;
+  border-right: 1px solid #666;
+  padding:10px;
+  display:flex;
+  align-items: center;
+  justify-content:center;
+}
+.avatar .fa-solid{font-size:50px;}
+.Bullet{margin: 0 8px;}
+/*comment*/
+/*pagination*/
+button {
+  background: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -ms-appearance: none;
+  -moz-appearance: none;
+  border: none;
+  cursor: pointer;
+}
+
+.page-btn {
+  background: #3525a1;
+  color: #fff;
+  height: 35px;
+  border-radius: 2px;
+  padding: 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: background 0.3s ease;
+  margin: 0 2px
+}
+
+.page-btn:first-of-type {
+  margin-left: 0;
+}
+
+.page-btn:last-of-type {
+  margin-right: 0;
+}
+
+.page-btn:not([class$="-page"]) {
+  width: 35px;
+}
+
+.pagination-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.page-btn[class*="-page"] {
+  background: #3525a1;
+  font-size: 0.6em;
+  font-weight: 700;
+}
+
+.page-btn.active {
+  background: rgb(114,103,189);
+  color: #fff;
+}
+
+.page-btn[disabled] {
+  opacity: 0.3;
+}
+/*pagination*/
+.pag-case{width: 100%;/*850px;*/
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.et_pb_column_1_2{
+  width: 100%!important;
+}
+
+/*.styles-select1>svg {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--form-subtle);
+  fill: currentColor;
+  width: 0.5em;
+  height: 0.5em;
+  pointer-events: none;
+}
+.styles-select2>svg {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--form-subtle);
+  fill: currentColor;
+  width: 0.5em;
+  height: 0.5em;
+  pointer-events: none;
+}*/
+@media screen and (max-width:1200px) {
+  .button-toggle-choise1, .button-toggle-choise2, .button-toggle-choise3, .button-toggle-choise4{padding: 2.5px;}
+  .typography_appearance-inherit__D7XqR{font-size: 10px;}
+  .fa-star{font-size:10px;}
+  /*.styles-body{
+    flex-direction: column;
+    margin: 75px auto;
+    width: 825px;
+  }
+  .styles_aside__W8bqt{
+    margin: 0 auto;
+  }*/
+}
+@media screen and (max-width:1069px) {
+  .styles-body{
+    flex-direction: column;
+    margin: 75px auto;
+    max-width: 825px;
+  }
+  .styles_aside__W8bqt{
+    margin: 0 auto;
+    width: 100%;
+  }
+  .typography_appearance-inherit__D7XqR{font-size: 14px;}
+  .fa-star{font-size:14px;}
+}
+
+@media screen and (max-width:430px) {
+  .page-btn {
+    padding: 0 2px;
+}
+}
